@@ -1,0 +1,27 @@
+﻿# Virtual environment
+venv/
+.venv/
+env/
+.env
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Trained machine learning models
+*.pkl
+*.joblib
+
+# Local CSV datasets
+*.csv
+
+# Streamlit / editor / OS files
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
